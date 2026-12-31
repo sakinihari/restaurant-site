@@ -19,3 +19,14 @@ A Django-based web application designed to make browsing and ordering food simpl
 - JavaScript
 - Bootstrap 
 - SQLite
+
+## Project Screenshot
+
+**Home Page**
+
+![Home Page](https://raw.githubusercontent.com/sakinihari/sakinihari/main/short%201.jpg)
+
+
+**Shopping Cart**
+
+![Shopping Cart](https://raw.githubusercontent.com/sakinihari/sakinihari/main/short%203.jpg)
